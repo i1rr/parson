@@ -682,6 +682,8 @@ void test_null_arguments(void) {
     TEST(json_object_dotget_object(object, NULL) == NULL);
     TEST(json_object_dotget_array(object, NULL) == NULL);
     TEST(json_object_dotget_boolean(object, NULL) == -1);
+    TEST(json_object_dothas_value(object, NULL) == 0);
+    TEST(json_object_dothas_value_of_type(object, NULL, JSONNumber) == 0);
 
     TEST(json_object_remove(object, NULL) == JSONFailure);
     TEST(json_object_remove(NULL, NULL) == JSONFailure);
